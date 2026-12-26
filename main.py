@@ -4,4 +4,4 @@ TEXT = "Those three dots vanished, so now I'm rehearsing replies to a message th
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
