@@ -1,7 +1,6 @@
 from pathlib import Path
 
-LINE = "Three dots appeared, vanished, and now I'm emotionally invested in a message that never legally existed."
-
-out_dir = Path("/output")
-out_dir.mkdir(parents=True, exist_ok=True)
-(out_dir / "entry.txt").write_text(LINE.strip(), encoding="utf-8")
+dots_line = "Three dots. Then nothing. Somewhere out there is a deleted sentence that would have changed my whole week."
+dots_target = Path("/output/entry.txt")
+dots_target.parent.mkdir(parents=True, exist_ok=True)
+dots_target.write_text(dots_line.strip())
