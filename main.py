@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Those three dots vanished, so now I'm rehearsing replies to a message that legally never existed."
+TEXT = "Three dots appeared, vanished, and now I'm emotionally invested in a message that never legally existed."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
